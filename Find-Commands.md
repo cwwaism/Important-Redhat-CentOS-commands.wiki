@@ -1,8 +1,6 @@
-# Important-Redhat-CentOS-commands wiki!
+# Find Commands
 
 ***
-
-## Find Commands
 
 To find all files that contain a particular text e.g. all files containing the word oracle
 
